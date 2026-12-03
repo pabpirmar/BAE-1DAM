@@ -1,1 +1,229 @@
+# Normalización. Primera Forma Normal.
 
+### Recuerda
+
+Una tabla está en primera forma normal si:
+- Todos los datos son atómicos
+- Todos los atributos o columnas son del mismo tipo de datos
+
+## Ejercicio 1
+
+Se tiene la siguiente tabla:
+
+| Nombre | Apellido | Edad | Dirección |
+| --- | --- | --- | --- |
+| Juan | Pérez | 30 | Calle 123 |
+| María | López | 25 | Calle 456 |
+| Pedro | García | 40 | Calle 789 |
+
+`¿Está esta tabla en 1FN?`
+
+Si cumple porque son el mismo tipo de datos y son atómicos, la tabla está en barchart
+
+
+## Ejercicio 2
+
+Se tiene la siguiente tabla:
+
+| Nombre | Apellido | Edad | Fecha de nacimiento |
+| --- | --- | --- | --- |
+| Juan | Pérez | 30 | 1993-07-20 |
+| María | López | 25 | 1998-08-25 |
+| Pedro | García | 40 | 1983-09-10 |
+
+`¿Está esta tabla en 1FN?`
+
+Si cumple porque son el mismo tipo de datos y son atómicos, la tabla está en barchart
+
+## Ejercicio 3
+
+Se tiene la siguiente tabla:
+
+| Nombre | Apellido | Edad | Dirección | Teléfono |
+|---|---|---|---|---|
+| Juan | Pérez | 30 | Calle 123 | 555-555-5555 |
+| María | López | 25 | Calle 456 | 555-555-5556 |
+| Pedro | García | 40 | Calle 789 | 555-555-5557 |
+
+`¿Está esta tabla en 1FN?`
+
+Si cumple porque son el mismo tipo de datos y son atómicos, la tabla está en barchart
+
+## Ejercicio 4
+
+Se tiene la siguiente tabla:
+
+| Ciudad | HabCiudad_M | Pais | HabPais_M | PerteneceUE | codAeropuerto | NombreAeropuerto | Distancia_km |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Madrid | 3 | España | 45 | Verdadero | MAD | Barajas | 13 |
+| París | 13 | Francia | 66 | Verdadero | CDG<br>ORY | Roissy De Gaulle<br>Orly | 23<br>16 |
+| Londres | 8,3 | Gran Bretaña | 60 | Verdadero | LHT<br>LTN | Heathrow<br>Luton | 28<br>48 |
+| Belgrado | 1,3 | Serbia | 7,5 | Falso | BEG | Nikola Tesla | 12 |
+| Viena | 1,8 | Austria | 8,5 | Verdadero | VIE | Schwechat | 18 |
+
+`¿Está esta tabla en 1FN?`
+
+No porque no cumple que los datos sean atómicos
+
+## Tabla corregida
+
+| Ciudad | HabCiudad_M | Pais | HabPais_M | PerteneceUE | codAeropuerto | NombreAeropuerto | Distancia_km |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Madrid | 3 | España | 45 | Verdadero | MAD | Barajas | 13 |
+| París | 13 | Francia | 66 | Verdadero | CDG | Roissy De Gaulle | 23 |
+| París | 13 | Francia | 66 | Verdadero | ORY | Orly | 16 |
+| Londres | 8,3 | Gran Bretaña | 60 | Verdadero | LHT | Heathrow | 28 |
+| Londres | 8,3 | Gran Bretaña | 60 | Verdadero | LTN | Luton | 48 |
+| Belgrado | 1,3 | Serbia | 7,5 | Falso | BEG | Nikola Tesla | 12 |
+| Viena | 1,8 | Austria | 8,5 | Verdadero | VIE | Schwechat | 18 |
+
+## Ejercicio 5
+
+Se tiene la siguiente tabla: 
+
+
+| DNI | Apellidos | Nombre | Asignatura |
+| --- | --- | --- | --- |
+| 6754567B | Ruiz García | Luis | Bases de Datos<br>Informática<br>Cartografía |
+| 8976345K | Pérez Illán | Marta | Bases de Datos<br>Geomática |
+| 5436725H | Juárez Lis | Ana | Geomorfología<br>Topografía y G.<br>Bases de Datos |
+
+`¿Está esta tabla en 1FN?`
+
+No porque no cumple que los datos sean atómicos
+
+## Tabla corregida
+
+`Persona`
+
+| DNI | Apellido1 | Apellido2 | Nombre | 
+| --- | --- | --- | --- |
+| 6754567B | Ruiz García | García | Luis | 
+| 8976345K | Pérez Illán | Illán | Marta | 
+| 5436725H | Juárez Lis | Lis | Ana | 
+
+`Persona_asignatura`
+
+| DNI | Asignatura |
+| --- | -- |
+| 6754567B | Bases de Datos |
+| 6754567B | Informática | 
+| 6754567B | Cartografía |
+| 8976345K | Bases de Datos |
+| 8976345K | Geomática |
+| 5436725H | Geomorfología |
+| 5436725H | Topografía y G.|
+| 5436725H | Bases de Datos |
+
+## Ejercicio 6
+
+Se tiene la siguiente tabla:
+
+| DNI | Apellidos | Nombre | Direccion | Ciudad | Provincia | Com_Aut | codigo | Asignatura | Nota |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 6754567B | Ruiz García | Luis | Mayor 23 | Madrid | Madrid | Madrid | 125002112<br>125001106<br>125001105 | Bases de Datos<br>Informática<br>Cartografía | 8<br>7<br>6 |
+| 8976345K | Pérez Illán | Marta | Alcalá 123 | Madrid | Madrid | Madrid | 125002112<br>125001104 | Bases de Datos<br>Geomática | 9<br>6 |
+| 5436725H | Juárez Lis | Ana | Bailén 45 | Bargas | Toledo | Castilla<br>La<br>Mancha | 125004208<br>125002110<br>125002112 | Geomorfología<br>Topografía y G.<br>Bases de Datos | 5<br>8<br>9 |
+
+`¿Está esta tabla en 1FN?`
+
+No porque no cumple que los datos sean atómicos
+
+## Tabla corregida
+
+`Persona`
+
+| DNI | Apellido1 | Apellido2 |Nombre | Direccion | Ciudad | Provincia | Com_Aut |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 6754567B | Ruiz | García |  Luis | Mayor 23 | Madrid | Madrid | Madrid |
+| 8976345K | Pérez | Illán | Marta | Alcalá 123 | Madrid | Madrid | Madrid |
+| 5436725H | Juárez | Lis | Ana | Bailén 45 | Bargas | Toledo |
+
+`Persona_asignatura`
+
+| DNI | codigo | Asignatura | Nota |
+| --- | --- | --- | --- |
+| 6754567B | 125002112 | Bases de Datos | 8 |
+| 6754567B | 125001106 | Informática | 7 | 
+| 6754567B | 125001105 | Cartografía | 6 |
+| 8976345K | 125002112 | Bases de Datos | 9 |
+| 8976345K | 125001104 | Geomática 6 |
+| 5436725H | 125004208 | Geomorfología | 5 |
+| 5436725H | 125002110 | Topografía y G. | 8 | 
+| 5436725H | 125002112 | Bases de Datos | 9 |
+
+## Ejercicio 7 
+
+Se tiene la siguiente tabla:
+
+
+| CodLibro | Titulo | Autor | Editorial | NombreLector | FechaDev |
+| --- | --- | --- | --- | --- | --- |
+| 1001 | Variable compleja | Murray Spiegel | McGraw Hill | Pérez Gómez, Juan | 15/04/2016 |
+| 1004 | Visual Basic 5 | E. Petroustsos | Anaya | Ríos Terán, Ana | 17/04/2016 |
+| 1005 | Estadística | Murray Spiegel | McGraw Hill | Roca, René | 16/04/2010 |
+| 1006 | Oracle University | Nancy Greenberg y Priya Nathan | Oracle Corp. | García Roque, Luis | 20/04/2015 |
+| 1007 | Clipper 5.01 | Ramalho | McGraw Hill | Pérez Gómez, Juan | 18/04/2015 |
+
+`¿Está esta tabla en 1FN?`
+
+No porque no cumple que los datos sean atómicos
+
+## Tabla corregida
+
+`Libro`
+
+| CodLibro | Titulo | Autor | Editorial | FechaDev |
+| --- | --- | --- | --- | --- |
+| 1001 | Variable compleja | Murray Spiegel | McGraw Hill | 15/04/2016 |
+| 1004 | Visual Basic 5 | Evangelos Pretoustos | Anaya | 17/04/2016 |
+| 1005 | Estadística | Murray | Spiegel McGraw Hill | 16/04/2010 |
+| 1006 | Oracle University | Nancy Greenberg | Oracle Corp. | 20/04/2015 |
+| 1006 | Oracle University | Priya Nathan | Oracle Corp. | 20/04/2015 |
+| 1007 | Clipper 5.01 | Ramalho | McGraw Hill |18/04/2015 |
+
+`Lector_Libro`
+
+| CodLibro | NombreLector |
+| --- | --- |
+| 1001 | Pérez Gómez, Juan |
+| 1004 | Ríos Terán, Ana |
+| 1005 | Roca, René |
+| 1006 | García Roque, Luis |
+| 1006 | García Roque, Luis |
+| 1007 |  Pérez Gómez, Juan |
+
+## Ejercicio 8
+
+Se tiene la siguiente tabla:
+
+
+| Código | Nombre | Cursos |
+| --- | --- | --- |
+| 1 | Marcos | Inglés |
+| 2 | Lucas | Contabilidad, Informática |
+| 3 | Marta | Inglés, Contabilidad |
+
+`¿Está esta tabla en 1FN?`
+
+No porque no cumple que los datos sean atómicos
+
+## Tabla corregida
+
+`Persona`
+
+| Código | Nombre | 
+| --- | --- | 
+| 1 | Marcos |
+| 2 | Lucas | 
+| 3 | Marta | 
+
+`Persona_Curso`
+
+| Código | Curso | 
+| --- | --- | 
+| 1 | Inglés |
+| 2 | Contabilidad |
+| 2 | Informática | 
+| 3 | Inglés |
+| 3 | Contabilidad | 
