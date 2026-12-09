@@ -1,6 +1,5 @@
 # Actividad 2. Modelos E/R extendidos
 
-
 # Ejercicio 1. Star Wars: flota de la Alianza Rebelde
 
 ## Posibles entidades y relaciones
@@ -58,7 +57,7 @@ La relación asignado_a también es de uno a muchos, pero en este caso una misi�
 
 **Frase 1: pertenece_a**
 
-[Diagrama: BASE (0,N) — pertenece_a — (1,1) VEHÍCULO]
+<img width="992" height="116" alt="ejercicio1_corregido-1  Star Wars – modelo de frase PERTENECE_A drawio" src="https://github.com/user-attachments/assets/0b08bf0a-85fa-481b-a62f-9ae3615c40ce" />
 
 Tipo de relación: 1:N.
 
@@ -68,7 +67,7 @@ Una base puede no tener vehículos asignados o tener varios. Sin embargo, cada v
 
 **Frase 2: asignado_a**
 
-[Diagrama: MISIÓN (1,N) — asignado_a — (0,1) VEHÍCULO]
+<img width="992" height="116" alt="ejercicio1_corregido-2  Star Wars – modelo de frase ASIGNADO_A drawio" src="https://github.com/user-attachments/assets/1ee13e26-d720-438b-94ea-12cb23f241f0" />
 
 Tipo de relación: 1:N.
 
@@ -80,7 +79,7 @@ Cada misión debe contar con uno o varios vehículos. Un vehículo puede no part
 
 **Primera especialización: VEHÍCULO**
 
-[Diagrama: VEHÍCULO — círculo d, total — TERRESTRE y AÉREO]
+<img width="522" height="408" alt="ejercicio1_corregido-2  Star Wars – modelo de frase ASIGNADO_A drawio (1)" src="https://github.com/user-attachments/assets/aa993da0-135b-45b9-90e0-d05a116626b7" />
 
 - **Disjunta (d):** Un vehículo no puede ser terrestre y aéreo al mismo tiempo.
 - **Total:** Todos los vehículos deben pertenecer obligatoriamente a uno de los dos subtipos.
@@ -91,7 +90,7 @@ El enunciado indica que todo vehículo de la flota es terrestre o aéreo, que no
 
 **Segunda especialización: TERRESTRE**
 
-[Diagrama: TERRESTRE — círculo d, parcial — DESLIZADOR y CAMINANTE]
+<img width="372" height="232" alt="ejercicio1_corregido-2  Star Wars – modelo de frase ASIGNADO_A drawio (2)" src="https://github.com/user-attachments/assets/5f4fa311-3572-40ad-9ca9-fb092a74813d" />
 
 - **Disjunta (d):** Un vehículo terrestre no puede ser deslizador y caminante al mismo tiempo.
 - **Parcial:** Un vehículo terrestre puede no pertenecer a ninguno de los dos subtipos.
@@ -135,7 +134,7 @@ En la relación asignado_a, cada misión debe tener al menos un vehículo y pued
 
 ### Modelo completo E/R
 
-[Insertar aquí el diagrama E/R completo con las entidades VEHÍCULO, BASE y MISIÓN, las relaciones pertenece_a y asignado_a, sus cardinalidades y las dos especializaciones.]
+<img width="1297" height="712" alt="ejercicio1_corregido-3  Star Wars – modelo E_R extendido completo drawio" src="https://github.com/user-attachments/assets/10216a37-6466-4c2d-914d-dfa31f3b1ce9" />
 
 **Justificación:**
 
@@ -238,7 +237,7 @@ La relación supervisa conecta un agente supervisor con una participación concr
 
 **Frase 1: participa_en**
 
-[Diagrama: AGENTE (0,N) — participa_en — (2,N) INVESTIGACIÓN]
+<img width="992" height="117" alt="ejercicio1_corregido-4  Stranger Things – modelo de frase PARTICIPA_EN drawio" src="https://github.com/user-attachments/assets/c87cc74b-b048-4540-a20c-4d4c10d1b485" />
 
 Tipo de relación: N:M.
 
@@ -248,15 +247,15 @@ Un agente puede no estar asignado a ninguna investigación o participar en varia
 
 **Frase 2: supervisa**
 
-[Diagrama: AGENTE supervisor (0,N) — supervisa — (1,1) AGREGACIÓN de AGENTE participante — participa_en — INVESTIGACIÓN]
+<img width="1367" height="597" alt="ejercicio1_corregido-6  Stranger Things – modelo E_R extendido completo drawio" src="https://github.com/user-attachments/assets/a7d23282-12d5-4488-8c9c-423c24c89f23" />
+<img width="1367" height="597" alt="ejercicio1_corregido-6  Stranger Things – modelo E_R extendido completo drawio" src="https://github.com/user-attachments/assets/a5fb44ce-73c6-4b66-9260-75a9902009e0" />
+<img width="542" height="127" alt="ejercicio1_corregido-5  Stranger Things – modelo de frase SUPERVISA drawio (1)" src="https://github.com/user-attachments/assets/c59dd1ab-f0e6-40f2-b788-dc6e9ba1914d" />
 
 Tipo de relación: 1:N.
 
 **Justificación:**
 
 Un agente puede no supervisar ninguna participación o supervisar varias. Sin embargo, cada participación concreta debe tener obligatoriamente un único supervisor.
-
-La agregación permite identificar exactamente qué participación está supervisando el agente, teniendo en cuenta tanto al agente participante como a la investigación.
 
 ### Identificación de entidades y fortaleza
 
@@ -288,7 +287,7 @@ En la relación supervisa, un agente puede no supervisar ninguna participación 
 
 ### Modelo completo E/R
 
-[Insertar aquí el diagrama E/R completo con las entidades AGENTE e INVESTIGACIÓN, la relación participa_en con sus atributos y la agregación que conecta esa participación con la relación supervisa.]
+<img width="1367" height="597" alt="ejercicio1_corregido-6  Stranger Things – modelo E_R extendido completo drawio" src="https://github.com/user-attachments/assets/c345625c-f8d1-427b-9562-103c903be0fc" />
 
 **Justificación:**
 
@@ -390,7 +389,7 @@ La relación participa_en es de muchos a muchos porque un estudiante puede parti
 
 **Frase 1: responsable_de**
 
-[Diagrama: DOCENTE (0,N) — responsable_de — (1,1) MISIÓN]
+<img width="992" height="116" alt="ejercicio1_corregido-7  Jujutsu Kaisen – modelo de frase RESPONSABLE_DE drawio" src="https://github.com/user-attachments/assets/0c298df2-d4d0-497d-9083-2909d146a776" />
 
 Tipo de relación: 1:N.
 
@@ -400,7 +399,7 @@ Un docente puede no tener ninguna misión asignada o ser responsable de varias. 
 
 **Frase 2: participa_en**
 
-[Diagrama: ESTUDIANTE (0,N) — participa_en — (1,N) MISIÓN]
+<img width="992" height="116" alt="ejercicio1_corregido-8  Jujutsu Kaisen – modelo de frase PARTICIPA_EN drawio" src="https://github.com/user-attachments/assets/c627e7d6-1014-480a-9e7f-61a952b29320" />
 
 Tipo de relación: N:M.
 
@@ -442,7 +441,7 @@ En la relación participa_en, un estudiante puede no haber participado todavía 
 
 ### Modelo completo E/R
 
-[Insertar aquí el diagrama E/R completo con las entidades INTEGRANTE y MISIÓN, los subtipos ESTUDIANTE y DOCENTE, las relaciones responsable_de y participa_en, sus cardinalidades y los atributos de las entidades y relaciones.]
+<img width="1067" height="874" alt="ejercicio1_corregido-9  Jujutsu Kaisen – modelo E_R extendido completo drawio" src="https://github.com/user-attachments/assets/d153ee55-2243-4a97-88bf-51bd1c08a5f6" />
 
 **Justificación:**
 
