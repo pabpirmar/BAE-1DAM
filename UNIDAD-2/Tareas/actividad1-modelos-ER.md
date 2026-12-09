@@ -256,7 +256,7 @@ Un jugador puede colaborar en ninguna construcción o en muchas, por eso su card
 
 ### Modelo completo E/R
 
-[Insertar diagrama E/R completo de MUNDO, CONSTRUCCIÓN y JUGADOR]
+<img width="937" height="427" alt="ejercicio1_corregido-Página 3 - Modelo E-R completo drawio" src="https://github.com/user-attachments/assets/67a88ec7-67b3-4f28-9383-f99b0bd81bbb" />
 
 **Justificación:** Se integran las tres entidades y sus relaciones en un único diagrama. También se añaden los atributos, sus identificadores y el atributo de la relación colabora_en, respetando las reglas del enunciado.
 
@@ -282,7 +282,6 @@ Un jugador puede colaborar en ninguna construcción o en muchas, por eso su card
 - La fecha de inicio de la colaboración se almacena en la relación colabora_en.
 
 **Justificación:** Estas reglas completan la información del modelo y permiten comprobar que el diagrama representa correctamente las condiciones del enunciado.
-
 
 ## 5. Fortnite: jugadores, escuadrones y partidas
 
@@ -313,11 +312,11 @@ La aplicación registra **partidas** mediante un código, una fecha, una hora y 
 
 **Relación pertenece_a:**
 
-[Insertar diagrama JUGADOR — pertenece_a — ESCUADRÓN]
+<img width="622" height="140" alt="ejercicio1_corregido-Página 1 - Modelo de frase 1 drawio" src="https://github.com/user-attachments/assets/6b93ba4a-481b-43ba-996d-05f0af2b5107" />
 
 **Relación participa_en:**
 
-[Insertar diagrama JUGADOR — participa_en — PARTIDA]
+<img width="602" height="140" alt="ejercicio1_corregido-Página 2 - Modelo de frase 2 drawio" src="https://github.com/user-attachments/assets/3b23ade8-399b-4c62-b13f-9116ac789f81" />
 
 **Justificación:** Se representan JUGADOR, ESCUADRÓN y PARTIDA mediante rectángulos y las relaciones pertenece_a y participa_en mediante rombos. La primera relación es de tipo 1:N y la segunda es de tipo N:M.
 
@@ -336,7 +335,7 @@ Un jugador puede no haber disputado ninguna partida o participar en muchas, por 
 
 ### Modelo completo E/R
 
-[Insertar diagrama E/R completo de JUGADOR, ESCUADRÓN y PARTIDA]
+<img width="1102" height="498" alt="ejercicio1_corregido-Página 3 - Modelo E-R completo drawio (1)" src="https://github.com/user-attachments/assets/d28c26d1-4177-46ea-8f28-7d4fbed8c967" />
 
 **Justificación:** Se integran las tres entidades y sus relaciones en un único diagrama. También se añaden los atributos y sus identificadores, además de los atributos propios de la relación participa_en, respetando las reglas del enunciado.
 
@@ -363,7 +362,6 @@ Un jugador puede no haber disputado ninguna partida o participar en muchas, por 
 - No se registra con qué escuadrón jugó cada participante en cada partida.
 
 **Justificación:** Estas reglas completan la información del modelo y permiten comprobar que el diagrama representa correctamente las condiciones del enunciado.
-
 
 ## 6. Arcane: personajes y vínculos familiares
 
@@ -402,7 +400,7 @@ La relación es_hermano_de es recursiva y simétrica: si un personaje es hermano
 
 **Frase 1: es_hermano_de**
 
-[Diagrama: PERSONAJE (0,N) — es_hermano_de — (0,N) PERSONAJE]
+<img width="250" height="397" alt="ejercicio1_corregido-Página 1 - Modelo de frase 1 drawio (1)" src="https://github.com/user-attachments/assets/4434f928-129a-4f64-a79c-9ae47b075223" />
 
 Tipo de relación: N:M.
 
@@ -412,7 +410,7 @@ Un personaje puede tener varios hermanos registrados o no tener ninguno. La rela
 
 **Frase 2: visita**
 
-[Diagrama: PERSONAJE (0,N) — visita — (0,N) LUGAR]
+<img width="842" height="181" alt="ejercicio1_corregido-Página 2 - Modelo de frase 2 drawio (1)" src="https://github.com/user-attachments/assets/a97ab20b-aca7-44be-95f4-c7ebb85f1c2b" />
 
 Tipo de relación: N:M.
 
@@ -437,7 +435,7 @@ En la relación visita, un personaje puede no haber visitado ningún lugar o hab
 
 ### Modelo completo E/R
 
-[Insertar aquí el diagrama E/R completo con las entidades PERSONAJE y LUGAR, las relaciones es_hermano_de y visita, y sus cardinalidades.]
+<img width="1122" height="521" alt="ejercicio1_corregido-Página 3 - Modelo E-R completo drawio (2)" src="https://github.com/user-attachments/assets/ba624035-5974-47fc-8454-b2d448bf2657" />
 
 **Justificación:**
 
@@ -467,7 +465,6 @@ Cada personaje y cada lugar tienen un código que los identifica de forma única
 **Justificación:**
 
 Estas restricciones completan el modelo porque algunas reglas no quedan expresadas directamente mediante las cardinalidades. Especialmente, hay que evitar que un personaje sea hermano de sí mismo y que una misma pareja de hermanos aparezca duplicada. También debe evitarse registrar varias visitas para la misma pareja de personaje y lugar.
-
 
 ## 7. Elden Ring: zonas, jefes y victorias
 
@@ -509,7 +506,7 @@ La relación aparece_en es de uno a muchos porque cada jefe pertenece a una sola
 
 **Frase 1: aparece_en**
 
-[Diagrama: ZONA (0,N) — aparece_en — (1,1) JEFE]
+<img width="832" height="183" alt="ejercicio1_corregido-Página 1 - Modelo de frase 1 drawio (2)" src="https://github.com/user-attachments/assets/1ce58328-968e-4ca5-865a-6d9d319ee2fd" />
 
 Tipo de relación: 1:N.
 
@@ -519,7 +516,7 @@ Una zona puede tener varios jefes registrados o no tener ninguno. Sin embargo, c
 
 **Frase 2: derrota**
 
-[Diagrama: JUGADOR (0,N) — derrota — (0,N) JEFE]
+<img width="832" height="183" alt="ejercicio1_corregido-Página 2 - Modelo de frase 2 drawio (2)" src="https://github.com/user-attachments/assets/ee7d79b2-b52c-4df0-b1a6-ec9c2b8702fb" />
 
 Tipo de relación: N:M.
 
@@ -544,7 +541,7 @@ En la relación derrota, un jugador nuevo puede no haber derrotado a ningún jef
 
 ### Modelo completo E/R
 
-[Insertar aquí el diagrama E/R completo con las entidades ZONA, JEFE y JUGADOR, las relaciones aparece_en y derrota, y sus cardinalidades.]
+<img width="1137" height="552" alt="ejercicio1_corregido-Página 3 - Modelo E-R completo drawio (3)" src="https://github.com/user-attachments/assets/5d6a97fb-5e31-4242-b4eb-4affe6339043" />
 
 **Justificación:**
 
@@ -615,7 +612,7 @@ La relación utiliza es ternaria porque intervienen JUGADOR, AGENTE y PARTIDA. E
 
 **Frase 1: utiliza**
 
-[Diagrama: JUGADOR — utiliza — AGENTE — PARTIDA. Los tres extremos conectan con el mismo rombo utiliza.]
+<img width="942" height="297" alt="ejercicio1_corregido-1  Modelo de frase drawio" src="https://github.com/user-attachments/assets/3391ef25-d9fc-4919-8d30-5fdb72eb58cd" />
 
 Relación ternaria: JUGADOR–AGENTE–PARTIDA.
 
@@ -643,7 +640,7 @@ Además, para cada pareja JUGADOR-PARTIDA solo puede existir un agente utilizado
 
 ### Modelo completo E/R
 
-[Insertar aquí el diagrama E/R completo con las entidades JUGADOR, AGENTE y PARTIDA conectadas mediante la relación ternaria utiliza. Añadir sus atributos, identificadores y las cardinalidades.]
+<img width="1137" height="467" alt="ejercicio1_corregido-2  Modelo E-R completo drawio" src="https://github.com/user-attachments/assets/474acf17-09f5-4f79-858d-8465fb7a187f" />
 
 **Justificación:**
 
@@ -726,7 +723,7 @@ La relación sobre es 1:N porque una versión puede recibir varias reseñas, per
 
 **Frase 1: tiene_versión**
 
-[Diagrama: JUEGO (0,N) — tiene_versión — (0,N) CONSOLA]
+<img width="927" height="131" alt="ejercicio1_corregido-1  Modelo de frase – VERSION drawio" src="https://github.com/user-attachments/assets/f22b381a-2c11-4a5c-b166-3f1a1a7862cd" />
 
 Tipo de relación: N:M.
 
@@ -736,7 +733,7 @@ Un juego puede estar registrado aunque todavía no tenga versiones publicadas. U
 
 **Frase 2: escribe**
 
-[Diagrama: USUARIO (0,N) — escribe — (1,1) RESEÑA]
+<img width="877" height="131" alt="ejercicio1_corregido-2  Modelo de frase – ESCRIBE drawio" src="https://github.com/user-attachments/assets/d4cae1fa-6f02-41d4-bbb3-b6f7c0f282c0" />
 
 Tipo de relación: 1:N.
 
@@ -744,9 +741,9 @@ Tipo de relación: 1:N.
 
 Un usuario puede no haber escrito ninguna reseña o haber escrito varias. Cada reseña debe pertenecer obligatoriamente a un único usuario.
 
-**Frase 3: sobre**
+**Frase 3: se refiere**
 
-[Diagrama: VERSIÓN (0,N) — sobre — (1,1) RESEÑA]
+<img width="937" height="562" alt="ejercicio1_corregido-3  Modelo de frase – SE_REFIERE_A drawio" src="https://github.com/user-attachments/assets/fc6ae607-ed6a-4991-b266-05ea03c758b4" />
 
 Tipo de relación: 1:N.
 
@@ -775,7 +772,7 @@ En la relación sobre, una versión puede no tener reseñas o recibir varias. Ca
 
 ### Modelo completo E/R
 
-[Insertar aquí el diagrama E/R completo con las entidades JUEGO, CONSOLA, USUARIO y RESEÑA, las relaciones tiene_versión, escribe y sobre, y sus cardinalidades.]
+<img width="962" height="707" alt="ejercicio1_corregido-4  Modelo E-R completo drawio" src="https://github.com/user-attachments/assets/aa972390-c09b-403f-8210-2e646409ce97" />
 
 **Justificación:**
 
